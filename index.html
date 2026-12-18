@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="en">
+
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+        <title>Motovanta</title>
+        <meta name="claude:search" content="Motovanta is a long automobile landing page with an illustrated header, ten short guidance sections, extra reference sections and a disclaimer.">
+        <link href="https://fonts.googleapis.com/css2?family=Oswald&family=Figtree&display=swap" rel="stylesheet">
+        <style>
+            :root {
+                box-sizing: border-box;
+                padding-top: env(safe-area-inset-top, 0px);
+                padding-bottom: env(safe-area-inset-bottom, 0px);
+            }
+            * {
+                box-sizing: border-box;
+            }
+            body {
+                margin: 0;
+                background: #16181c;
+                color: #f2f2f2;
+                font: 17px/1.75 Figtree, sans-serif;
+            }
+            h1, h2, h3, .logo {
+                font-family: 'Oswald', sans-serif;
+                line-height: 1.2;
+                margin: 0 0 .4em;
+            }
+            h1 {
+                font-size: clamp(2.3rem, 6vw, 4rem);
+            }
+            h2 {
+                font-size: 1.45rem;
+                color: #ff6a13;
+            }
+            .logo {
+                font-size: 2rem;
+                color: #ff6a13;
+            }
+            .wrap {
+                max-width: 1040px;
+                margin: auto;
+                padding: 34px 20px;
+            }
+            svg {
+                display: block;
+                width: 100%;
+                height: auto;
+                border-bottom: 10px solid #ff6a13;
+            }
+            .box {
+                margin-top: 48px;
+            }
+            .wide {
+                grid-column: 1 / -1;
+            }
+            .scroll {
+                overflow-x: auto;
+            }
+            table {
+                width: 100%;
+                border-collapse: collapse;
+            }
+            td {
+                padding: 12px;
+                border: 1px solid #ff6a13;
+            }
+            tr:first-child td {
+                font-weight: 700;
+            }
+            footer {
+                border-top: 4px solid #ff6a13;
+                font-size: .9rem;
+            }
+            .list {
+                counter-reset: n;
+            } .item {
+                counter-increment: n;
+                border-left: 6px solid #ff6a13;
+                background: #22252b;
+                padding: 20px 24px;
+                margin-bottom: 16px;
+            } .item h2::before {
+                content: counter(n, decimal-leading-zero) "  ";
+            }
+        </style>
+    </head>
+
+    <body>
+        <!-- Heading section -->
+        <header class="wrap">
+            <p class="logo">Motovanta</p>
+            <h1>Care for the machine that moves you</h1>
+            <p>Simple maintenance habits for bikes and cars. A little attention every week can help your vehicle run smoothly and feel dependable.</p>
+        </header>
+
+        <!-- Vehicle illustration -->
+        <svg viewBox="0 80 1200 300" role="img" aria-label="Vehicle illustration">
+            <rect y="80" width="1200" height="300" fill="#9fb4c4"/>
+            <rect y="340" width="1200" height="40" fill="#454b52"/>
+            <path d="M440 300l90-90h160l80 90M530 210l70 90h170M690 210l-20-50h50M500 200h80" fill="none" stroke="#ff6a13" stroke-width="18"/><circle cx="440" cy="300" r="62" fill="#111" stroke="#cfd4da" stroke-width="12"/><circle cx="780" cy="300" r="62" fill="#111" stroke="#cfd4da" stroke-width="12"/>
+        </svg>
+
+        <!-- Main content -->
+        <main class="wrap">
+            <div class="list">
+
+            <section class="item">
+                <h2>Take The Next Step</h2>
+                <p>Begin with the owner’s manual. It lists service intervals, fluid grades and tyre pressure for your model.</p>
+            </section>
+
+            <section class="item">
+                <h2>Quality You Can Trust</h2>
+                <p>Use parts and oils that the maker recommends. Ask for a bill so you have a record.</p>
+            </section>
+
+            <section class="item">
+                <h2>See What’s Inside</h2>
+                <p>Look under the hood or seat once in a while. Spot loose wires, leaks or corrosion early.</p>
+            </section>
+
+            <section class="item">
+                <h2>Find What You Need</h2>
+                <p>Keep a basic kit with a tyre gauge, torch and cloth. It helps with quick checks.</p>
+            </section>
+
+            <section class="item">
+                <h2>Simple & Convenient</h2>
+                <p>Note service dates in your phone. Reminders make upkeep easier.</p>
+            </section>
+
+            <section class="item">
+                <h2>Discover New Options</h2>
+                <p>Ask your service centre about seasonal check-ups before the monsoon or a long trip.</p>
+            </section>
+
+            <section class="item">
+                <h2>Worth a Look Today</h2>
+                <p>Check tyres for cuts, wear and correct pressure. They are your only contact with the road.</p>
+            </section>
+
+            <section class="item">
+                <h2>Make Your Next Move</h2>
+                <p>Test brakes gently before every long ride. Unusual noise needs a mechanic.</p>
+            </section>
+
+            <section class="item">
+                <h2>Explore Your Options</h2>
+                <p>Compare authorised and trusted local garages on service quality and clarity of pricing.</p>
+            </section>
+
+            <section class="item">
+                <h2>Start Exploring Today</h2>
+                <p>Start with a five-minute weekly check of lights, mirrors, oil and tyres.</p>
+            </section>
+
+            </div>
+
+        <section class="box">
+            <h2>Weekly and monthly checklist</h2>
+            <div class="scroll">
+            <table>
+                <tr><td>When</td><td>Check</td></tr>
+                <tr><td>Weekly</td><td>Tyre pressure, lights, horn</td></tr>
+                <tr><td>Monthly</td><td>Engine oil, coolant, brake fluid</td></tr>
+                <tr><td>Before a long trip</td><td>Spare tyre, documents, battery</td></tr>
+            </table>
+            </div>
+        </section>
+
+        <section class="box">
+            <h2>Riding and driving safely</h2>
+            <h3>Wear protection</h3>
+            <p>Use a certified helmet on two wheels and a seat belt in cars.</p>
+            <h3>Stay alert</h3>
+            <p>Avoid phone use and take breaks when you feel tired.</p>
+            <h3>Rainy days</h3>
+            <p>Slow down, keep more distance and brake smoothly.</p>
+        </section>
+
+        </main>
+
+        <!-- Footer and disclaimer -->
+        <footer>
+            <div class="wrap">
+                <strong>Disclaimer</strong>
+                <p>Motovanta shares general automobile information only. It is not professional mechanical, financial or legal advice. Features, prices, rules and specifications vary and can change, so please check the owner’s manual, the manufacturer, authorised dealers or a qualified technician. Illustrations do not show actual products. Motovanta is not responsible for any loss, damage or injury arising from reliance on this content.</p>
+                <p>© 2026 Motovanta</p>
+            </div>
+        </footer>
+    </body>
+
+</html>
